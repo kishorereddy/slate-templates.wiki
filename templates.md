@@ -105,5 +105,24 @@ template.core
 }
 ```
 
+# 6. data integration with code
+Ultimately the data for the template comes from your application.
+In order to supply the data for the template through code you would do the following:
+```java
+// 1. Get the content of the template from your asset file.
+String templateContent = getTemplateContent("events_for_week.txt");
+
+// 2. Get the template service
+TemplateService svc = new TemplateService();
+
+// 3. build a list of events for the template
+List<Event> events = getEventsForThisWeek();
+
+// 4. Now supply the data to the template engine
+svc.getData().put("days", events);
+
+// 5. Now execute the template and get the control.
+TemplateView tview = svc.executeTemplate(templateContent);
+```
 
 
