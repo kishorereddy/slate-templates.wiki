@@ -1,7 +1,7 @@
 templates are defined in a normal text file.
 there are few key features that templates support
 
-## 1. associate template to style group
+## 1. link style group to template
 In the example below the .core links the template to the css style group called "core" in your style file.
 
 ```javascript
