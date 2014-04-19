@@ -11,7 +11,7 @@ list down height=200
 {   
    img 'icon_event' width=30
    text5:title.accent 'Dinner in the city'
-   text5.time      '@7 pm'
+   text5.time      '7 pm'
    text6.location  'City winery'
 }
 
