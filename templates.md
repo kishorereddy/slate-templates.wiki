@@ -1,5 +1,5 @@
 templates are defined in a normal text file.
-there are few key features that templates support
+list below are some of the features of the templates
 
 ## 1. link style group to template
 In the example below the .core links the template to the css style group called "core" in your style file.
@@ -65,6 +65,30 @@ setup
 }
 template.core
 {				
+	// display the test data here...
+}
+```
+
+## 4. data integration and loops
+Use the example above ( loading some sample data ), we can now bind that data to controls and even loop through collections. For more information on how to bind see the data wiki page.
+
+```javascript
+define test-data
+setup 
+{
+	// 2. configures the data during design mode
+	ifdef test-data	
+		set events = [		
+			{ DayName : 'MON', Title: 'Event 1', Location: 'Conference room a', StartTime: '1:30 pm' },
+			{ DayName : 'TUE', Title: 'Event 2', Location: 'Conference room b', StartTime: '2:30 pm' },
+			{ DayName : 'WED', Title: 'Event 3', Location: 'Conference room c', StartTime: '3:30 pm' },
+			{ DayName : 'THU', Title: 'Event 4', Location: 'Conference room d', StartTime: '4:30 pm' },
+			{ DayName : 'FRI', Title: 'Event 5', Location: 'Conference room e', StartTime: '5:30 pm' },
+		]
+	endif
+}
+template.core
+{				
 	@each( day in days )
 	{
 		list down
@@ -77,7 +101,6 @@ template.core
 	}
 }
 ```
-
 
 
 
