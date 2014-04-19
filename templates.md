@@ -54,59 +54,31 @@ setup
 
 ## 4. setup section for data ( optional )
 A nice feature of the template is to provide a "setup" section which allows you to define variables such as arrays and dictionaries for the purpose of loading up some sample data for the template.
-```java
+```javascript
 define test-data
 setup 
 {
 	# 2. configures the data during design mode
 	ifdef test-data	
-		set days = [
-			{
-				DayName : 'MON', DayDate: 20, 
-				TempHigh: 40, TempLow: 25, AlarmTime: '9 am', 
-				FirsteventTime: '10:00 am', TotalEvents: 2, TotalBdays: 3
-			},
-			{
-				DayName : 'TUE', DayDate: 21, WeatherImage: 'weather.sun.medium.png', 
-				TempHigh: 40, TempLow: 25, AlarmTime: '9 am', 
-				FirsteventTime: '10:00 am', TotalEvents: 2, TotalBdays: 3
-			},
-			{
-				DayName : 'WED', DayDate: 22, WeatherImage: 'weather.sun.medium.png', 
-				TempHigh: 40, TempLow: 25, AlarmTime: '9 am', 
-				FirsteventTime: '10:00 am', TotalEvents: 2, TotalBdays: 3
-			},
-			{
-				DayName : 'THU', DayDate: 23, WeatherImage: 'weather.sun.medium.png', 
-				TempHigh: 40, TempLow: 25, AlarmTime: '9 am', 
-				FirsteventTime: '10:00 am', TotalEvents: 2, TotalBdays: 3
-			},
-			{
-				DayName : 'FRI', DayDate: 24, WeatherImage: 'weather.sun.medium.png', 
-				TempHigh: 40, TempLow: 25, AlarmTime: '9 am', 
-				FirsteventTime: '10:00 am', TotalEvents: 2, TotalBdays: 3
-			}
+		set events = [		
+			{ DayName : 'MON', Title: 'Event 1', Location: 'Conference room a', StartTime: '1:30 pm' },
+			{ DayName : 'TUE', Title: 'Event 2', Location: 'Conference room b', StartTime: '2:30 pm' },
+			{ DayName : 'WED', Title: 'Event 3', Location: 'Conference room c', StartTime: '3:30 pm' },
+			{ DayName : 'THU', Title: 'Event 4', Location: 'Conference room d', StartTime: '4:30 pm' },
+			{ DayName : 'FRI', Title: 'Event 5', Location: 'Conference room e', StartTime: '5:30 pm' },
 		]
 	endif
 }
 template.core
-{
-	list across
-	{			
-		@each( day in days )
+{				
+	@each( day in days )
+	{
+		list down
 		{
-			list.col2 down
-			{
-				text6.accent  @day.DayName	 alignh='center'		
-				text6.strong  @day.DayDate	 alignh='center'		
-				img @day.WeatherImage alignh='right'  	
-				text6.accent   @day.TempHigh	 alignh='center'		
-				text6   @day.TempLow	 alignh='center'		
-				text6   @day.AlarmTime		 alignh='center'	
-				text6   @day.FirsteventTime	 alignh='center'
-				text6  @day.TotalEvents	alignh='center'
-				text6  @day.TotalBdays	alignh='center'	
-			}
+			text6.accent  @day.Title
+			text6.accent  @day.DayName	
+			text6.accent  @day.StartTime	
+			text6.accent  @day.Location
 		}
 	}
 }
