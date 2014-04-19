@@ -69,7 +69,7 @@ template.core
 }
 ```
 
-## 4. data integration and loops
+## 5. data integration and loops
 Use the example above ( loading some sample data ), we can now bind that data to controls and even loop through collections. For more information on how to bind see the data wiki page.
 
 ```javascript
