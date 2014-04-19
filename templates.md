@@ -89,14 +89,17 @@ setup
 }
 template.core
 {				
-	@each( day in days )
+	list:root down
 	{
-		list down
+		@each( day in days )
 		{
-			text6.accent  @day.Title
-			text6.accent  @day.DayName	
-			text6.accent  @day.StartTime	
-			text6.accent  @day.Location
+			list down
+			{
+				text6.accent  @day.Title
+				text6.accent  @day.DayName	
+				text6.accent  @day.StartTime	
+				text6.accent  @day.Location
+			}
 		}
 	}
 }
