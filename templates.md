@@ -40,8 +40,7 @@ define test-data
 setup 
 {	
 	ifdef test-data	
-		set events = [
-		
+		set events = [		
 			{ DayName : 'MON', Title: 'Event 1', Location: 'Conference room a', StartTime: '1:30 pm' },
 			{ DayName : 'TUE', Title: 'Event 2', Location: 'Conference room b', StartTime: '2:30 pm' },
 			{ DayName : 'WED', Title: 'Event 3', Location: 'Conference room c', StartTime: '3:30 pm' },
