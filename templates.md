@@ -58,7 +58,7 @@ A nice feature of the template is to provide a "setup" section which allows you 
 define test-data
 setup 
 {
-	# 2. configures the data during design mode
+	// 2. configures the data during design mode
 	ifdef test-data	
 		set events = [		
 			{ DayName : 'MON', Title: 'Event 1', Location: 'Conference room a', StartTime: '1:30 pm' },
