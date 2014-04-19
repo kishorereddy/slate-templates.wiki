@@ -69,6 +69,27 @@ group:core
     h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
 }
 ```
+
+# 4. style group inheritance
+style groups can inherit from another style group.
+this allows a level of reuse and extension on existing groups
+```css
+vars
+{		
+    baseFontSize:          50;
+    baseTextHeaderWeight:  'bold';
+    baseTextColor:         'Gray';
+    baseTextColorAccent:   'Red';		
+}
+group:core
+{ 
+    h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+}
+group:eventlist inherits=core
+{
+    
+}
+```
 1. multiple groups of styles can be defined.
 2. each group can then be linked to a template.
 # full example of default style file
