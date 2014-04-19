@@ -4,7 +4,7 @@ the fundamental structure of the tag form is :
 | tag | :name | .style | .style2 | default attribute value | remaining attributes | body |
 | :------------ | :---------- | :---------- |:---------- |:---------- |:---------- |:---------- |
 | list| :event| .accent | .contrast| down | height=200 | {  }  |
-| text5 | :title | .accent | .strong | 'this is some text' | color='Red' |  |
+| text5 | :title | .accent | .strong | 'this is some text' | color='Red' | N/A ( only for lists,box ) |
 
 ```html
 list down height=200
