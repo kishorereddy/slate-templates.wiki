@@ -16,8 +16,8 @@ template.core
 ```
 
 ## 2. using comments
-Comments are in the form of // just like in java. 
-Multi-line comments /* */ are NOT supported.
+1. Comments are in the form of // just like in java. 
+2. Multi-line comments /* */ are NOT supported.
 
 ```javascript
 template.core
