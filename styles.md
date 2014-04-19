@@ -2,11 +2,33 @@ styles in slates are defined in a separate text file.
 there is a lot of similarity to css and slate styles also include some extra functionality that is similar to sass/less to reduce style duplication.
 
 
-# 1. setup variables
-
+# 1. setup variables in file
+```css
+vars
+{		
+        baseFontSize:          50;
+        baseTextHeaderWeight:  'bold';
+	baseTextColor:         'Gray';
+	baseTextColorAccent:   'Red';	
+}
+```
 
 # 2. basic calculations
+basic math calculations are available
 
+```css
+vars
+{ 
+       h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h2 { font-size: (@baseTopFontSize -  4); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h3 { font-size: (@baseTopFontSize -  8); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h4 { font-size: (@baseTopFontSize - 12); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h5 { font-size: (@baseTopFontSize - 16); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h6 { font-size: (@baseTopFontSize - 20); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h7 { font-size: (@baseTopFontSize - 24); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h8 { font-size: (@baseTopFontSize - 28); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+}
+```
 
 # full example of default style file
 ```css
