@@ -46,9 +46,10 @@ there are only a few tags needed to support most major structures for content.
 
 
 ## attributes
-each tag can have a collection of attributes in the form of key=value pairs ( like html ).
-however, each attribute value does NOT need to be enclosed in quotes "" such as for numbers and colors and predefined values such as left, center, right.
-"list mode=across width=200 { .. }"
+
+1. each tag can have a collection of attributes in the form of key=value pairs ( like html ).
+2. each attribute value does NOT need to be enclosed in quotes "" such as for numbers and predefined values such as left, center, right. "list mode=across width=200 { .. }"
+3. each tag has a default attribute so you can omit this name and just provide the value right after the style e.g. h3.accent 'this is heading 3'
 
 below are the most common attributes supported ( which are the same as most android/windows phone attributes )
 
