@@ -105,7 +105,7 @@ template.core
 }
 ```
 
-# 6. data integration with code
+## 6. data integration with code
 Ultimately the data for the template comes from your application.
 In order to supply the data for the template through code you would do the following:
 ```java
