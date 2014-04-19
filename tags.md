@@ -33,8 +33,7 @@ list down height=200
 
  
 ## supported tags
-there are only a few tags needed to support most major structures.
-most of these structures are types that used to generate content in which case it's mostly read-only data.
+there are only a few tags needed to support most major structures for content.
 
 | tag | purpose  | default attribute | example |
 | :------------ | :------------ | :------------ | :------------ |
