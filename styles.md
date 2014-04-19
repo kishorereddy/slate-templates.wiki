@@ -37,7 +37,7 @@ group:core
 }
 ```
 
-# 3. style group name ( linking group to template )
+# 3. style group name 
 you must provide a name for a style group. this allows you to link that group to a template
 ```css
 vars
@@ -45,18 +45,11 @@ vars
     baseFontSize:          50;
     baseTextHeaderWeight:  'bold';
     baseTextColor:         'Gray';
-    baseTextColorAccent:   'Red';	
+    baseTextColorAccent:   'Red';		
 }
 group:core
 { 
     h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h2 { font-size: (@baseTopFontSize -  4); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h3 { font-size: (@baseTopFontSize -  8); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h4 { font-size: (@baseTopFontSize - 12); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h5 { font-size: (@baseTopFontSize - 16); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h6 { font-size: (@baseTopFontSize - 20); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h7 { font-size: (@baseTopFontSize - 24); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h8 { font-size: (@baseTopFontSize - 28); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
 }
 ```
 
