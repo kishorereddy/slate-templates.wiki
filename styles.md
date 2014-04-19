@@ -14,7 +14,7 @@ vars
 ```
 
 # 2. basic calculations
-basic math calculations are available
+basic math calculations are available which include +, -, *, /
 
 ```css
 vars
