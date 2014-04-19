@@ -70,7 +70,7 @@ group:core
 }
 ```
 
-# 4. style group inheritance
+# 5. style group inheritance
 style groups can inherit from another style group.
 this allows a level of reuse and extension on existing groups
 ```css
@@ -90,9 +90,9 @@ group:eventlist inherits=core
     
 }
 ```
-1. multiple groups of styles can be defined.
-2. each group can then be linked to a template.
-# full example of default style file
+
+
+# 6. default style file provided
 ```css
 vars
 {	
