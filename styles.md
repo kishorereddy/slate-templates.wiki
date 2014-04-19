@@ -53,6 +53,22 @@ group:core
 }
 ```
 
+# 4. multiple style groups
+you can have multiple style groups in a file.
+each style group can be  linked to a different template.
+```css
+vars
+{		
+    baseFontSize:          50;
+    baseTextHeaderWeight:  'bold';
+    baseTextColor:         'Gray';
+    baseTextColorAccent:   'Red';		
+}
+group:core
+{ 
+    h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+}
+```
 1. multiple groups of styles can be defined.
 2. each group can then be linked to a template.
 # full example of default style file
