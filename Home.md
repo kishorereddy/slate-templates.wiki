@@ -6,6 +6,7 @@ Like most templating engines, Slate templates consists of 3-4 major components/p
 4. [Tags](https://github.com/kishorereddy/slate-templates/wiki/tags)
 
 ## Use cases
+Listed below are some of the most common use cases for templates and how to execute them for android in java.
 
 ### Setup
 ```Java
@@ -74,7 +75,7 @@ Theme theme = svc.loadTheme(themeContent);
 ```Java
 
 TemplateService svc = new TemplateService();
-TemplateView tview = svc.loadTemplate(templateContent);
+TemplateView tview = svc.executeTemplate(templateContent);
 ```
 
 
@@ -82,7 +83,7 @@ TemplateView tview = svc.loadTemplate(templateContent);
 ```Java
 
 TemplateService svc = new TemplateService();
-TemplateView tView = svc.loadTemplate(templateContent);
+TemplateView tView = svc.executeTemplate(templateContent);
 View view = tview.View;
 
 // Now you can add the generated view to your UI.
@@ -94,7 +95,7 @@ View view = tview.View;
 ```Java
 
 TemplateService svc = new TemplateService();
-TemplateView tView = svc.loadTemplate(templateContent);
+TemplateView tView = svc.executeTemplate(templateContent);
 
 // 1. Get control by name ( if name was setup in template )
 View view = tview.getViewByName("firstName");
@@ -109,7 +110,7 @@ View view = tview.getViewById(id);
 
 ### 6: Register click handler
 ```Java
-TemplateView tView = svc.loadTemplate(templateContent);
+TemplateView tView = svc.executeTemplate(templateContent);
 tview.registerClickHandler("firstName", this);
 tview.registerClickHandler(tview.getViewIdByName(, this);
 ```
