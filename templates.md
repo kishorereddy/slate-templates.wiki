@@ -87,7 +87,7 @@ template.core
 ```
 
 ## 5. data integration and loops
-Use the example above ( loading some sample data ), we can now bind that data to controls and even loop through collections. For more information on how to bind see the data wiki page.
+Using the example above ( loading some sample data ), we can now bind that data to controls and even loop through collections. For more information on how to bind see the [Data wiki page](https://github.com/kishorereddy/slate-templates/wiki/data)
 
 ```javascript
 define test-data
