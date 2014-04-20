@@ -38,23 +38,33 @@ template.core
 }
 ```
 
-## 3. pre-processor directives
-You can use pre-processor directives ( like #define in c# or c++ )
-This comes in handy for testing purposes. 
 
-**example** : the example below defines test-data and checks for this to load some sample data for the template
+## 3. setup section for data ( optional )
+A nice feature of the template is to provide a "setup" section which allows you to define variables such as arrays and dictionaries for the purpose of loading up some sample data for the template.
 ```javascript
-define test-data
 setup 
-{	
-	ifdef test-data	
-	    // set some sample data here.
-	endif
+{
+	// 2. configures the data during design mode	
+	set events = [		 
+		{ DayName : 'MON', Title: 'Event 1', Location: 'Conference room a', StartTime: '1:30 pm' },
+		{ DayName : 'TUE', Title: 'Event 2', Location: 'Conference room b', StartTime: '2:30 pm' },
+		{ DayName : 'WED', Title: 'Event 3', Location: 'Conference room c', StartTime: '3:30 pm' },
+		{ DayName : 'THU', Title: 'Event 4', Location: 'Conference room d', StartTime: '4:30 pm' },
+		{ DayName : 'FRI', Title: 'Event 5', Location: 'Conference room e', StartTime: '5:30 pm' },
+	]
+}
+template.core
+{				
+	// display the test data here...
 }
 ```
 
-## 4. setup section for data ( optional )
-A nice feature of the template is to provide a "setup" section which allows you to define variables such as arrays and dictionaries for the purpose of loading up some sample data for the template.
+
+## 4. pre-processor directives
+You can use pre-processor directives ( like #define in c# or c++ )
+This comes in handy for testing purposes. 
+
+**example** : the example below defines test-data and only loads sample data if test-data is defined.
 ```javascript
 define test-data
 setup 
