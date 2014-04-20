@@ -3,6 +3,7 @@ list below are some of the features of the templates
 
 ## 1. linking styles to templates
 Styles are associated to a template by linking the style of the template tag to the name of the style in the styles file. 
+
 For more information about styles see [Styles](https://github.com/kishorereddy/slate-templates/wiki/styles)
 
 **Example**:
