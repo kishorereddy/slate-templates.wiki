@@ -16,6 +16,8 @@ vars
 # 2. basic calculations
 basic math calculations are available which include +, -, *, /
 
+the example below creates h1 to h6 heading styles with decreasing font-sizes by a value of 4.
+
 ```css
 vars
 {		
