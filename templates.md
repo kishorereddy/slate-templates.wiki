@@ -1,8 +1,11 @@
 templates are defined in a normal text file.
 list below are some of the features of the templates
 
-## 1. link style group to template
-In the example below the .core links the template to the css style group called "core" in your style file.
+## 1. linking styles to templates
+Styles are associated to a template by linking the style of the template tag to the name of the style in the styles file. 
+
+**Example**:
+In the example below the style of the template tag **.core** tells the engine to use the **.core** style group in the styles file.
 
 ```javascript
 template.core
@@ -33,9 +36,11 @@ template.core
 }
 ```
 
-## 3. pre-processor directive
+## 3. pre-processor directives
 You can use pre-processor directives ( like #define in c# or c++ )
-This comes in handy in the example below which defines test-data and checks for this to load some sample data for the template
+This comes in handy for testing purposes. 
+
+**example** : the example below defines test-data and checks for this to load some sample data for the template
 ```javascript
 define test-data
 setup 
