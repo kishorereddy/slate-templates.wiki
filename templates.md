@@ -117,12 +117,14 @@ Ultimately the data for the template comes from your application.
 In order to supply the data for the template through code you would do the following:
 ```java
 // 1. Get the content of the template from your asset file.
+// assume a 'getTemplateContent' method exists gets a file content from your app
 String templateContent = getTemplateContent("events_for_week.txt");
 
 // 2. Get the template service
 TemplateService svc = new TemplateService();
 
 // 3. build a list of events for the template
+// assume a 'getEventsForThisWeek' method exists to return some events date
 List<Event> events = getEventsForThisWeek();
 
 // 4. Now supply the data to the template engine
