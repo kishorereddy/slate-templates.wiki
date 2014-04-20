@@ -93,8 +93,29 @@ group:eventlist inherits=core
 }
 ```
 
+# 6. loading themes in code
+to load a theme in code you would do the following:
+```java
+import com.slate.templates.templating.*;
 
-# 6. default style file provided
+// 1. Get instance of template service
+TemplateService svc = new TemplateService();
+
+// 2. Add theme variables.
+svc.loadThemeVariable("iconWtSmall", "80", true);
+svc.loadThemeVariable("iconWtLarge", "300", true);
+
+// 3. Get the theme file from your data source ( assets or elsewhere )
+String themeContent = getAssetContent("default_theme.txt");
+
+// 4. Now load the theme.
+svc.loadTheme(_themeContent);
+
+```
+
+
+
+# 7. default style file provided
 ```css
 vars
 {	
