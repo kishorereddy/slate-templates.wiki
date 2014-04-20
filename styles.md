@@ -99,8 +99,6 @@ group:eventlist inherits=core
 vars
 {	
 	screenWidth:		   @app.screenWidth;
-	boardWidth:            @app.screenWidth;
-	boardHeight:           @app.screenHeight;
 	themeColor:	   	       @app.themeColor;
 	baseTopFontSize:       @app.textFontSizeMax;
 	baseTextColor:         @app.textColor;
@@ -108,10 +106,6 @@ vars
 	baseTextColorLight:    @app.textColorLight;
 	baseTextColorContrast: @app.themeColorContrast;
 	baseTextHeaderWeight:  bold;
-	baseIconFolder:        @app.iconFolder;
-	baseIconFolderWeather: @app.iconFolderWeather;
-	baseIconWeatherUnits:  @app.weatherUnitsIcon;
-	baseIconWidth:         @app.iconWidth;	
 }
 
 group:core
