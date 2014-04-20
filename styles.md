@@ -136,7 +136,7 @@ group:core
 	.label        { margin:'0,0,0,0';  color: Gray; }
 	.contrast     { margin:'0,0,0,0';  color: @baseTextColorContrast; }
 	
-	.left { alignh:'center'; }
+	.left { alignh:'left'; }
 	.center { alignh:'center'; }
 	.right { alignh:'right'; }
 	
