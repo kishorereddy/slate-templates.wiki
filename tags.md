@@ -13,7 +13,7 @@ text6 @fullName
 text6 text=@fullName
 
 // 3. reference to android strings resources
-text6 text=@r.strings.samplename
+text6 @r.strings.samplename
 
 // 4. use static text
 text6 text='john doe'
