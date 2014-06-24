@@ -1,9 +1,10 @@
 Like most templating engines, Slate templates consists of 3-4 major components/phases. these include the templates themselves and the features supported. The syntax for the tags, and how to supply data to the template.
 
-1. [Templates](https://github.com/kishorereddy/slate-templates/wiki/templates)
-2. [Styles](https://github.com/kishorereddy/slate-templates/wiki/styles)
-3. [Data](https://github.com/kishorereddy/slate-templates/wiki/data)
-4. [Tags](https://github.com/kishorereddy/slate-templates/wiki/tags)
+1. [basics](https://github.com/kishorereddy/slate-templates/wiki/basics)
+2. [tags](https://github.com/kishorereddy/slate-templates/wiki/tags)
+3. [templates](https://github.com/kishorereddy/slate-templates/wiki/templates)
+4. [styles](https://github.com/kishorereddy/slate-templates/wiki/styles)
+5. [data](https://github.com/kishorereddy/slate-templates/wiki/data)
 
 ## Use cases
 Listed below are some of the most common use cases for templates and how to execute them for android in java.
