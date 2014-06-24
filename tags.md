@@ -1,21 +1,23 @@
 # Supported tags
 slate templates supports most of the tags representing controls in android / windows.
 
-** most values for attributes can be supplied as variable references** 
+**most values for attributes can be supplied as variable references** 
 
 example:
 ```javascript
-// 1. use static text
-text6 text='john doe'
+// 1. omitting default attribute name 
+// and referencing variable name passed into template
+text6 @fullName
 
-// 2. reference android strings
-text6 text=@r.strings.samplename
-
-// 3. reference variable passed into template
+// 2. reference variable passed into template
 text6 text=@fullName
 
-// 4. concise mode omitting default attribute name
-text6 @fullName
+// 3. reference to android strings resources
+text6 text=@r.strings.samplename
+
+// 4. use static text
+text6 text='john doe'
+
 ```
 
 ## supported tags
