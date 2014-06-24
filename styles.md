@@ -131,23 +131,20 @@ vars
 
 group:core
 {
-	h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-	h2 { font-size: (@baseTopFontSize -  4); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-	h3 { font-size: (@baseTopFontSize -  8); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-	h4 { font-size: (@baseTopFontSize - 12); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-	h5 { font-size: (@baseTopFontSize - 16); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-	h6 { font-size: (@baseTopFontSize - 20); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-	h7 { font-size: (@baseTopFontSize - 24); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-	h8 { font-size: (@baseTopFontSize - 28); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+	h1 { font-weight: @baseTextHeaderWeight; }
+   h2 { font-weight: @baseTextHeaderWeight; }
+   h3 { font-weight: @baseTextHeaderWeight; }
+   h4 { font-weight: @baseTextHeaderWeight; }
+   h5 { font-weight: @baseTextHeaderWeight; }
+   h6 { font-weight: @baseTextHeaderWeight; }
+   
 	
-	text1 { font-size:  @baseTopFontSize      ; color: @baseTextColor;  }
-	text2 { font-size: (@baseTopFontSize -  4); color: @baseTextColor;  }
-	text3 { font-size: (@baseTopFontSize -  8); color: @baseTextColor;  }
-	text4 { font-size: (@baseTopFontSize - 12); color: @baseTextColor;  }
-	text5 { font-size: (@baseTopFontSize - 16); color: @baseTextColor;  }
-	text6 { font-size: (@baseTopFontSize - 20); color: @baseTextColor;  }
-	text7 { font-size: (@baseTopFontSize - 24); color: @baseTextColor;  }
-	text8 { font-size: (@baseTopFontSize - 28); color: @baseTextColor;  }
+   text1 { color: @baseTextColor;  }
+   text2 { color: @baseTextColor;  }
+   text3 { color: @baseTextColor;  }
+   text4 { color: @baseTextColor;  }
+   text5 { color: @baseTextColor;  }
+   text6 { color: @baseTextColor;  }
 	
 	.light        { margin:'0,0,0,0';  color: @baseTextColorLight;    }
 	.strong       { margin:'0,0,0,0';  font-weight:bold; }
@@ -161,21 +158,19 @@ group:core
 	.center { alignh:'center'; }
 	.right { alignh:'right'; }
 	
-	.col1  { margin:'10,0,0,10';  width: ( @screenWidth * .08 ); }	
-	.col1b { margin:'10,0,0,10';  width: ( @screenWidth * .12 ); }	
-	.col2  { margin:'10,0,0,10';  width: ( @screenWidth * .16 ); }
-	.col2b { margin:'10,0,0,10';  width: ( @screenWidth * .20 ); }
-	.col3  { margin:'10,0,0,10';  width: ( @screenWidth * .25 ); }
-	.col4  { margin:'10,0,0,10';  width: ( @screenWidth * .33 ); }
-	.col4b { margin:'10,0,0,10';  width: ( @screenWidth * .38 ); }
-	.col5  { margin:'10,0,0,10';  width: ( @screenWidth * .42 ); }
-	.col6  { margin:'10,0,0,10';  width: ( @screenWidth * .50 ); }
-	.col7  { margin:'10,0,0,10';  width: ( @screenWidth * .58 ); }
-	.col8  { margin:'10,0,0,10';  width: ( @screenWidth * .66 ); }
-	.col9  { margin:'10,0,0,10';  width: ( @screenWidth * .75 ); }	
-	.col10 { margin:'10,0,0,10';  width: ( @screenWidth * .83 ); }
-	.col11 { margin:'10,0,0,10';  width: ( @screenWidth * .91 ); }
-	.col12 { margin:'10,0,0,10';  width: @screenWidth      ; }
+	.col1  { width: ( @screenWidth * .08 ); }	
+   .col2  { width: ( @screenWidth * .16 ); }
+   .col3  { width: ( @screenWidth * .25 ); }
+   .col4  { width: ( @screenWidth * .33 ); }
+   .col5  { width: ( @screenWidth * .42 ); }
+   .col6  { width: ( @screenWidth * .50 ); }
+   .col7  { width: ( @screenWidth * .58 ); }
+   .col8  { width: ( @screenWidth * .66 ); }
+   .col9  { width: ( @screenWidth * .75 ); }	
+   .col10 { width: ( @screenWidth * .83 ); }
+   .col11 { width: ( @screenWidth * .91 ); }
+   .col12 { width:   @screenWidth      ; }
+   	
 		
 	.iconSmall  { width: @app.iconWtSmall; }
 	.iconMedium { width: @app.iconWtMedium; }
