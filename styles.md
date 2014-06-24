@@ -55,7 +55,7 @@ vars
 }
 group:core
 { 
-    h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+    h1 {  font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
 }
 ```
 
@@ -72,7 +72,7 @@ vars
 }
 group:core
 { 
-    h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+    h1 {  font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
 }
 ```
 
@@ -89,7 +89,7 @@ vars
 }
 group:core
 { 
-    h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+    h1 {  font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
 }
 group:eventlist inherits=core
 {
