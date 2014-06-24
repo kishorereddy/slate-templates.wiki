@@ -6,7 +6,7 @@ the fundamental structure of the tag form is :
 
 ```javascript
 
-tag:{name}.{style1}.{style2} ( {attribute}* ) 
+tag:{name}.{style1}.{style2} ( {attribute}* ) { {body} }
 
 ```
 
