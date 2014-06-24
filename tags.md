@@ -11,7 +11,7 @@ there are only a few tags needed to support most major structures for content.
 | text1 - text6 | normal text | text | text5 'this is text 6' |
 | p | paragraph text ( text6 with margins ) | text | p 'this is paragraph' |
 | list | container | mode=( across, down ) | list across { ... } |
-| img  | image | src | img 'weather_sunny.png' |
+| img  | image | src | img @ic_weather_sunny |
 | circle | cirlce shape | width | circle 30 |
 | box| box to hold only 1 element | width |  |
 
@@ -26,7 +26,7 @@ below are the most common attributes supported ( which are the same as most andr
 
 | name | type | used for | default value | examples |
 | :------------ | :------------ | :------------ | :------------ |:------------ |
-| text| string | **h1** to **h6** **p** **text1** to **text6** | '' | text='text goes here' NOTE: text is the default attribute, so the word text= can be omitted completely and written as h2 'heading 2' refer to default attributes for more info |
+| text| string | **h1** to **h6** **p** **text1** to **text6** | '' | text='text goes here'  |
 | color| string | **h1** to **h6** **p** **text1** to **text6** | default text color | color='Red' or color='#242424' |
 | background-color | string | **list**, **box** |  default background color | color='Red' or color='#242424' |
 | mode | across or down | **list** | down | list mode=across or list across |
@@ -39,3 +39,92 @@ below are the most common attributes supported ( which are the same as most andr
 | margin-bottom | number | all | 0 |  margin-bottom=200 |
 | alignh | left or center or right  |  all | left | alignh=center |
 | alignv | top or center or bottom|  all | center | alignv=center |
+
+
+## Text
+text tags are the most common and closely match html tags
+
+**default attribute** text
+
+| type | tag names | examples |
+| :------------ | :------------ |:------------ |
+| headings | h1 - h6 | h1 'heading 1' |
+| normal text| text1 - text6 | text6 'this is small text' |
+| paragraph | p | p 'this is paragraph text' |
+
+**examples**
+
+```javascript
+// The different heading sizes 1-6.
+h1 text='heading 1 ( biggest )'
+h2 text='heading 2'
+
+// Omitting default attribute text=
+h6 'heading 6 ( smallest )'
+
+// Normal text sizes 1 - 6
+text1 text='this is normal text in size 1 ( biggest )'
+text2 text='this is normal text in size 2'
+
+// Omitting default attribute text=
+text6 'this is normal text in size 6 ( smallest )'
+p     'paragraph text'
+
+```
+
+
+## Images
+
+**default attribute** src
+
+| attribute name| allowed value | examples |
+| :------------ | :------------ |:------------ |
+| src | @ic_icon or @variableName | img @ic_alarm  |
+| width | number | img width=100 |
+| height | number | img width=100 height=120 |
+
+**NOTE**: 
+
+1. Using pixels for width / height is not recommended to enable UI elements to scale to different device resolutions
+2. Instead, you can link styles to images. 
+3. Soon, slate will support specifying dp for width/height. such as width=100dp
+
+
+**examples**
+
+```javascript
+// 1. set the image to the alarm icon ( in android drawable folder )
+img src=@ic_alarm width=100 height=100
+
+// 2. avoid using pixels... instead use styles and default attribute 
+img.iconSmall @ic_alarm
+
+// 3. you can also set the image source dynamically by referencing a variable.
+img.iconMid @weather.currentImage
+
+```
+
+
+## Lists
+
+**default attribute** mode
+
+| type | tag names | examples |
+| :------------ | :------------ |:------------ |
+| headings | h1 - h6 | h1 'heading 1' |
+| normal text| text1 - text6 | text6 'this is small text' |
+| paragraph | p | p 'this is paragraph text' |
+
+**examples**
+
+```javascript
+// 1. set the image to the alarm icon ( in android drawable folder )
+img src=@ic_alarm width=100 height=100
+
+// 2. avoid using pixels... instead use styles and default attribute 
+img.iconSmall @ic_alarm
+
+// 3. you can also set the image source dynamically by referencing a variable.
+img.iconMid @weather.currentImage
+
+```
