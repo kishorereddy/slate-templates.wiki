@@ -28,14 +28,18 @@ vars
 }
 group:core
 { 
-    h1 { font-size:  @baseTopFontSize      ; font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h2 { font-size: (@baseTopFontSize -  4); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h3 { font-size: (@baseTopFontSize -  8); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h4 { font-size: (@baseTopFontSize - 12); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h5 { font-size: (@baseTopFontSize - 16); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h6 { font-size: (@baseTopFontSize - 20); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h7 { font-size: (@baseTopFontSize - 24); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
-    h8 { font-size: (@baseTopFontSize - 28); font-weight: @baseTextHeaderWeight; color: @baseTextColor; }
+    .col1  { width: ( @screenWidth * .08 ); }	
+   .col2  { width: ( @screenWidth * .16 ); }
+   .col3  { width: ( @screenWidth * .25 ); }
+   .col4  { width: ( @screenWidth * .33 ); }
+   .col5  { width: ( @screenWidth * .42 ); }
+   .col6  { width: ( @screenWidth * .50 ); }
+   .col7  { width: ( @screenWidth * .58 ); }
+   .col8  { width: ( @screenWidth * .66 ); }
+   .col9  { width: ( @screenWidth * .75 ); }	
+   .col10 { width: ( @screenWidth * .83 ); }
+   .col11 { width: ( @screenWidth * .91 ); }
+   .col12 { width:   @screenWidth      ; }
 }
 ```
 
@@ -158,7 +162,7 @@ group:core
 	.center { alignh:'center'; }
 	.right { alignh:'right'; }
 	
-	.col1  { width: ( @screenWidth * .08 ); }	
+   .col1  { width: ( @screenWidth * .08 ); }	
    .col2  { width: ( @screenWidth * .16 ); }
    .col3  { width: ( @screenWidth * .25 ); }
    .col4  { width: ( @screenWidth * .33 ); }
