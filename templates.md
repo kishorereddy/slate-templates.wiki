@@ -137,22 +137,30 @@ template.core
 Ultimately the data for the template comes from your application.
 In order to supply the data for the template through code you would do the following:
 ```java
-// 1. Get the content of the template from your asset file.
-// assume a 'getTemplateContent' method exists gets a file content from your app
-String templateContent = getTemplateContent("events_for_week.txt");
-
-// 2. Get the template service
+// 1. Get the template service
 TemplateService svc = new TemplateService();
+svc.initialize((Activity)this);
 
-// 3. build a list of events for the template
-// assume a 'getEventsForThisWeek' method exists to return some events date
+// 2. setup the references to the resource 
+// strings and images and styles.
+svc.Context.ResourceStyles = R.style.class;
+svc.Context.ResourceStrings = R.string.class;
+svc.Context.ResourceImages  = R.drawable.class;
+
+// 3. load the theme and set optional variables
+svc.registerDefaultStyles();
+svc.setThemeVariable("textColorAccent", "#2980B9", true);
+svc.loadThemeFile("slate_theme_default.txt");
+
+// 3. OPTIONAL: setup some sample data to use in template.
 List<Event> events = getEventsForThisWeek();
-
-// 4. Now supply the data to the template engine
 svc.getData().put("days", events);
 
-// 5. Now execute the template and get the control.
-TemplateView tview = svc.executeTemplate(templateContent);
+// 4. Now execute template and get view
+TemplateView tview = svc.executeTemplateFile("events_for_week.txt");
+
+// Get the built view and add it to your page
+View rootView = tview.RootView;
 ```
 
 
