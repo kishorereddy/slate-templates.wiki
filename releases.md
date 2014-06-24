@@ -14,7 +14,7 @@ first version of slate templates
 **june 24, 2014**
 
 
-### MAJOR FEATURES
+### First release
 1. common tags supported ( list, text, headings, images )
 2. css like styles
 3. templating system functional
