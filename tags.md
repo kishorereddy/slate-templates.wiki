@@ -1,3 +1,6 @@
+# basics
+listed on this page are all basic syntax, supported tags, default attributes and other information needed to get you started with slate template tags.
+
 ## syntax
 the fundamental structure of the tag form is :
 
@@ -9,6 +12,9 @@ tag:{name}.{style1}.{style2} ( {attribute}* )
 
 ## ids
 you can create ids / names for a tag by suffixing the tag with :{name}
+
+**optional**
+
 example:
 ```javascript
 text6:firstName 'john'
@@ -18,6 +24,9 @@ text6:lastName  'doe'
 
 ## styles
 you can link 1 to maximum 5 styles to a tag by suffixing the tag with .{stylename}.
+
+**optional**
+
 example:
 ```javascript
 text6.accent        'this is accented'
@@ -26,6 +35,8 @@ text6.accent.strong 'this is accented and bolded'
 
 ## attributes
 just like xml tags can have attributes ( key=value pairs ). some differences are
+
+**optional**
 
 ```javascript
 // In this example mode=down can be written as just down
