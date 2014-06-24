@@ -10,13 +10,16 @@ example:
 text6 @fullName
 
 // 2. reference variable passed into template
-text6 text=@fullName
+text6 @fullName
 
 // 3. reference to android strings resources
 text6 @r.strings.samplename
 
 // 4. use static text
-text6 text='john doe'
+text6 'john doe'
+
+// 5. explicitly specifying the text=
+text6 text=@fullName
 
 ```
 
