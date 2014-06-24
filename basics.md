@@ -34,7 +34,7 @@ text6.accent.strong 'this is accented and bolded'
 ```
 
 ## 4. attributes
-just like xml tags can have attributes ( key=value pairs ). some differences are
+just like xml, tags can have attributes ( key=value pairs ). 
 
 **optional**
 
