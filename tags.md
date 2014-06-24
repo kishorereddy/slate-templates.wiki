@@ -1,5 +1,6 @@
 # Supported tags
-slate templates supports most of the tags representing controls in android / windows.
+slate templates supports most of the basic tags representing controls in android / windows.
+Other tags are coming up in the next version. check the main page for upcoming releases.
 
 **most values for attributes can be supplied as variable references** 
 
