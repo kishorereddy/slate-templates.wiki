@@ -108,14 +108,14 @@ template.core
 {				
 	list:root down
 	{
-		@each( day in days )
+		@each( event in events )
 		{
 			list down
 			{
-				text6.accent  @day.Title
-				text6.accent  @day.DayName	
-				text6.accent  @day.StartTime	
-				text6.accent  @day.Location
+				text6.accent  @event.Title
+				text6.accent  @event.DayName	
+				text6.accent  @event.StartTime	
+				text6.accent  @event.Location
 			}
 		}
 	}
