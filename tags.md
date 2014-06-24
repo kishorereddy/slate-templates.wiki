@@ -1,6 +1,22 @@
 # Supported tags
 slate templates supports most of the tags representing controls in android / windows.
 
+** most values for attributes can be supplied as variable references** 
+
+example:
+```javascript
+// 1. use static text
+text6 text='john doe'
+
+// 2. reference android strings
+text6 text=@r.strings.samplename
+
+// 3. reference variable passed into template
+text6 text=@fullName
+
+// 4. concise mode omitting default attribute name
+text6 @fullName
+```
 
 ## supported tags
 there are only a few tags needed to support most major structures for content.
@@ -52,6 +68,14 @@ text tags are the most common and closely match html tags
 | normal text| text1 - text6 | text6 'this is small text' |
 | paragraph | p | p 'this is paragraph text' |
 
+### supported attributes
+| attribute name| allowed value | examples |
+| :------------ | :------------ |:------------ |
+| text| string | text='some text here'  |
+| text| string | text='some text here'  |
+| text| string | text='some text here'  |
+| text| string | text='some text here'  |
+
 **examples**
 
 ```javascript
@@ -77,6 +101,7 @@ p     'paragraph text'
 
 **default attribute** src
 
+### supported attributes
 | attribute name| allowed value | examples |
 | :------------ | :------------ |:------------ |
 | src | @ic_icon or @variableName | img @ic_alarm  |
@@ -109,7 +134,7 @@ img.iconMid @weather.currentImage
 
 **default attribute** mode
 
-
+### supported attributes
 | attribute name| allowed value | examples |
 | :------------ | :------------ |:------------ |
 | mode| across or down | list across { ... } |
@@ -139,7 +164,6 @@ list down
    p 'paragraph text 1'
    p 'paragraph text 2'
 }
-
 
 // 6. Now list children with variable widths based on the parent
 list across
