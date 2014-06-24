@@ -108,7 +108,8 @@ list down
    h1 'heading 1'
    
    // Child list goes across and has 3 text fields
-   // NOTE: .col4 is a reference to a style that takes up 33% of it parent containers width.
+   // NOTE: .col4 is a reference to a style that takes up
+   // 33% of it parent containers width.
    list across
    {
        text6.col4 'col 1 of 3'
