@@ -106,11 +106,14 @@ import com.slate.templates.templating.*;
 TemplateService svc = new TemplateService();
 
 // 2. Add theme variables.
-svc.loadThemeVariable("iconWtSmall", "80", true);
-svc.loadThemeVariable("iconWtLarge", "300", true);
+svc.Context.ResourceStyles = R.style.class;
+svc.Context.ResourceStrings = R.string.class;
+svc.Context.ResourceImages  = R.drawable.class;
 
-// 3. Get the theme file from your data source ( assets or elsewhere )
-String themeContent = getAssetContent("default_theme.txt");
+// 3. load the theme and set optional variables
+svc.registerDefaultStyles();
+svc.setThemeVariable("textColorAccent", "#2980B9", true);
+svc.loadThemeFile("slate_theme_default.txt");
 
 // 4. Now load the theme.
 svc.loadTheme(_themeContent);
