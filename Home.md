@@ -9,7 +9,7 @@ Like most templating engines, Slate templates consists of 3-4 major components/p
 ## Use cases
 Listed below are some of the most common use cases for templates and how to execute them for android in java.
 
-### Setup
+### 1. Setup
 ```Java
 TemplateService svc = new TemplateService();
 
@@ -37,7 +37,7 @@ page.addView(R.id.pnlContainer, tview.RootView);
 ```
 
 
-### 1: Load data
+### 2: Load data
 ```Java
 // Same setup as before..
 
