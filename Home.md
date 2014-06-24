@@ -81,28 +81,25 @@ svc.setData("users", users);
 ### 3: Load theme variables
 ```Java
 
-TemplateService svc = new TemplateService();
-TemplateView tview = svc.executeTemplate(templateContent);
+svc.setThemeVariable("textColorAccent", "#2980B9", true);
+svc.setThemeVariable("textColorContrast", "#333333", true);
+
 ```
 
 
 ### 4: Load template and get the generated control
 ```Java
 
-TemplateService svc = new TemplateService();
-TemplateView tView = svc.executeTemplate(templateContent);
-View view = tview.View;
+TemplateView tview = svc.executeTemplateFile("slate_sample1.txt");
+View view = tview.RootView;
 
-// Now you can add the generated view to your UI.
-((ViewGroup)findViewById(R.id.panel1)).addView(view);
 ```
 
 
-### 5: Load template and get the generated control
+### 5: Load template and get the generated controls by name
 ```Java
 
-TemplateService svc = new TemplateService();
-TemplateView tView = svc.executeTemplate(templateContent);
+TemplateView tView = svc.executeTemplateFile("slate_sample1.txt");
 
 // 1. Get control by name ( if name was setup in template )
 View view = tview.getViewByName("firstName");
@@ -118,6 +115,22 @@ View view = tview.getViewById(id);
 ### 6: Register click handler
 ```Java
 TemplateView tView = svc.executeTemplate(templateContent);
-tview.registerClickHandler("firstName", this);
-tview.registerClickHandler(tview.getViewIdByName(, this);
+view.setOnClickListener("firstName", this);
+
+...
+@Override
+public void onClick(View view) {
+	if(view.getTag().toString().equals("action_phone"))
+	{
+		_templateView.setText("message", "phone icon clicked", null);
+	}
+	else if(view.getTag().toString().equals("action_chat"))
+	{
+		_templateView.setText("message", "chat icon clicked", null);
+	}
+	else if(view.getTag().toString().equals("action_share"))
+	{
+		_templateView.setText("message", "share icon clicked", null);
+	}
+}
 ```
