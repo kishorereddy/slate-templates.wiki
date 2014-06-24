@@ -39,7 +39,7 @@ the following tags are currently supported in slate. more tags / controls will b
 | box| box to hold only 1 element | width |  |
 
 
-## Text
+# Text
 text tags are the most common and closely match html tags
 
 **default attribute** text
@@ -79,7 +79,7 @@ p     'paragraph text'
 ```
 
 
-## Images
+# Images
 
 **default attribute** src
 
@@ -112,7 +112,7 @@ img.iconMid @weather.currentImage
 ```
 
 
-## Lists
+# Lists
 
 **default attribute** mode
 
