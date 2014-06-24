@@ -12,6 +12,15 @@ Like most templating engines, Slate templates consists of 3-4 major components/p
 ## Use cases
 Listed below are some of the most common use cases for templates and how to execute them for android in java.
 
+### Prerequisites
+slate template default settings rely on a few simple setups:
+
+**Refer to styles.xml in the Sample application in the the slate_beta.zip file**
+
+1. having styles defined for H1 to H6, Text1 to Text6 in your styles
+2. having all your templates reside in the assets folder ( for now )
+3. having a default theme/styles file ( a sample is provided in the sample app )
+
 ### 1. Setup
 ```Java
 TemplateService svc = new TemplateService();
