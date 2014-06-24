@@ -170,7 +170,7 @@ below are the most common attributes supported ( which are the same as most andr
 
 | name | type | used for | default value | examples |
 | :------------ | :------------ | :------------ | :------------ |:------------ |
-| load | true or false | showing or hiding control | '' | load='false' load=@shouldLoad |
+| load | true or false | showing or hiding control | 'true' | load='false' load=@shouldLoad |
 | width | number | all | match_parent | width=200 |
 | height| number | all | wrap_content | height=200 | 
 | margin | string | all | 0| margin='10,0,10,5' | 
