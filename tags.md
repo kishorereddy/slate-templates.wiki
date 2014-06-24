@@ -51,12 +51,12 @@ text tags are the most common and closely match html tags
 | paragraph | p | p 'this is paragraph text' |
 
 ### supported attributes
-| attribute name| allowed value | examples |
+| attribute name| allowed value | description | examples |
 | :------------ | :------------ |:------------ |
-| text| string | text='some text here'  |
-| text| string | text='some text here'  |
-| text| string | text='some text here'  |
-| text| string | text='some text here'  |
+| text| string | testing | text='some text here'  |
+| color | string | testing |color='some text here'  |
+| emptyvalue | string | testing | text='some text here'  |
+| suffix | string | testing | text='some text here'  |
 
 **examples**
 
