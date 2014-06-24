@@ -9,14 +9,14 @@ there are only a few tags needed to support most major structures for content.
 | :------------ | :------------ | :------------ | :------------ |
 | h1 - h6 | heading text | text | h1 'heading 1' |
 | text1 - text6 | normal text | text | text5 'this is text 6' |
-| p | paragraph text ( same text6 but with margins ) | text | p 'this is paragraph' |
+| p | paragraph text ( text6 with margins ) | text | p 'this is paragraph' |
 | list | container | mode=( across, down ) | list across { ... } |
 | img  | image | src | img 'weather_sunny.png' |
 | circle | cirlce shape | width | circle 30 |
 | box| box to hold only 1 element | width |  |
 
 
-## attributes
+## common attributes
 
 1. each tag can have a collection of attributes in the form of key=value pairs ( like html ).
 2. each attribute value does NOT need to be enclosed in quotes "" such as for numbers and predefined values such as left, center, right. "list mode=across width=200 { .. }"
@@ -38,3 +38,4 @@ below are the most common attributes supported ( which are the same as most andr
 | margin-left | number | all | 0 | margin-left=200 |
 | margin-bottom | number | all | 0 |  margin-bottom=200 |
 | alignh | left or center or right  |  all | left | alignh=center |
+| alignv | top or center or bottom|  all | center | alignv=center |
