@@ -1,7 +1,7 @@
 # basics
 listed on this page are all basic syntax, supported tags, default attributes and other information needed to get you started with slate template tags.
 
-## syntax
+## 1. syntax
 the fundamental structure of the tag form is :
 
 ```javascript
@@ -10,7 +10,7 @@ tag:{name}.{style1}.{style2} ( {attribute}* ) { {body} }
 
 ```
 
-## ids
+## 2. ids
 you can create ids / names for a tag by suffixing the tag with :{name}
 
 **optional**
@@ -22,7 +22,7 @@ text6:lastName  'doe'
 ```
 
 
-## styles
+## 3. styles
 you can link 1 to maximum 5 styles to a tag by suffixing the tag with .{stylename}.
 
 **optional**
@@ -33,7 +33,7 @@ text6.accent        'this is accented'
 text6.accent.strong 'this is accented and bolded'
 ```
 
-## attributes
+## 4. attributes
 just like xml tags can have attributes ( key=value pairs ). some differences are
 
 **optional**
@@ -66,7 +66,7 @@ list.accent down
 
 
 
-## default attributes
+## 5. default attributes
 to provide a very concise syntax, most tags have what are called default attributes. the name of the default attribute for a tag can be omitted and the value can simply be supplied.
  
 **the value for the default attribute must come after the tag and its optional id, style(s).**
@@ -98,13 +98,28 @@ list down
 ```
 
 
+## 6. child elements
+nested tags are supported in slate. some tags such as a list can have child tags and those child tags can have child tags. currently, only the **list** can have child tags.
 
-| tag | :name | .style | .style2 | default attribute value | remaining attributes | body |
-| :------------ | :---------- | :---------- |:---------- |:---------- |:---------- |:---------- |
-| list| :event| .accent | .contrast| down | height=200 | {  }  |
-| text5 | :title | .accent | .strong | 'this is some text' | color='Red' | N/A ( only for container elements like list,box ) |
+example:
+```javascript
+list down
+{
+   h1 'heading 1'
+   
+   // Child list goes across and has 3 text fields
+   // NOTE: .col4 is a reference to a style that takes up 33% of it parent containers width.
+   list across
+   {
+       text6.col4 'col 1 of 3'
+       text6.col4 'col 2 of 3'
+       text6.col4 'col 3 of 3'
+   }
+}
+```
 
-```html
+## 7. more examples
+```javascript
 list down height=200
 {   
    img 'icon_event' width=30
