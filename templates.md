@@ -7,7 +7,7 @@ each template must contain the template {  } syntax
 template.core
 {
   // put your nodes in here
-  list
+  list down
   {
   }
 }
