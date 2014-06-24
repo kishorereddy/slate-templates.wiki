@@ -115,9 +115,6 @@ svc.registerDefaultStyles();
 svc.setThemeVariable("textColorAccent", "#2980B9", true);
 svc.loadThemeFile("slate_theme_default.txt");
 
-// 4. Now load the theme.
-svc.loadTheme(_themeContent);
-
 ```
 
 
