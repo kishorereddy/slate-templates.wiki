@@ -11,31 +11,49 @@ Listed below are some of the most common use cases for templates and how to exec
 
 ### Setup
 ```Java
-
 TemplateService svc = new TemplateService();
-TemplateView tview = svc.executeTemplate(" text5.accent.strong 'hello world!' ");
 
+// 1. give the templating the activity
+// This is the easiest way to setup the context,
+// resources, windows manager on the templating system.
+svc.initialize((Activity)this);
+
+// 2. Now set the resource strings / images
+svc.Context.ResourceStyles = R.style.class;
+svc.Context.ResourceStrings = R.string.class;
+svc.Context.ResourceImages = R.drawable.class;
+
+// 3. Load the theme file ( just like css )
+svc.registerDefaultStyles();
+svc.setThemeVariable("textColorAccent", "#2980B9", true);
+svc.loadThemeFile("slate_theme_default.txt");
+
+// 4. Put some data into template
+svc.setData("firstName", "john doe");    	
+
+// 4. Now execute template (must be located in assets folder )
+TemplateView tview = svc.executeTemplateFile("slate_sample1.txt");
 page.addView(R.id.pnlContainer, tview.RootView);
 ```
 
 
 ### 1: Load data
 ```Java
-TemplateService svc = new TemplateService();
+// Same setup as before..
 
 // You can programmatically supply the data to the template.
 // 1. Put in simple data values.
-svc.getData().putData("name", "slate");
-svc.getData().putData("isActive", false);
-svc.getData().putData("total", 304);
-svc.getData().putData("activeDate", new Date(2014,4,2));
+svc.setData("name", "slate");
+svc.setData("isActive", false);
+svc.setData("total", 304);
+svc.setData("activeDate", new Date(2014,4,2));
 
 // 2. Put in a hashmap data value named "weather"
 HashMap<String, Object> weatherData = new HashMap<String, Object>();
 weatherData.put("todayHigh", 60);
 weatherData.put("todayLow", 40);
 weatherData.put("todayConditions", "Sunny");
-svc.getData().putData("weather", weatherdata);
+svc.setData("weather", weatherdata);
 
 // 3. In the template you can then refer to the data 
 // text6 @weather.todayHigh
@@ -47,7 +65,7 @@ svc.getData().putData("weather", weatherdata);
 // This is allow retrieval of either Fields and/or properties.
 // This allows you to also control the naming convention e.g. camel case.
 User user = new User("john", "doe", 30);
-svc.getData().putData("user", user);
+svc.setData("user", user);
 
 // Now you can get the custom objects properties or fields.
 // text6 @user.firstName
@@ -57,22 +75,10 @@ svc.getData().putData("user", user);
 List<User> users = new ArrayList<User>();
 users.add(new User("john", "doe", 30));
 users.add(new User("john", "doe", 30));
-svc.getData().putData("user", user);
+svc.setData("users", users);
 ```
 
-
-### 2: Load theme
-```Java
-
-String themeContent = "";
-
-TemplateService svc = new TemplateService();
-Theme theme = svc.loadTheme(themeContent);
-
-```
-
-
-### 3: Load template
+### 3: Load theme variables
 ```Java
 
 TemplateService svc = new TemplateService();
