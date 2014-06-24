@@ -160,7 +160,7 @@ list across
 ```
 
 
-## common attributes
+# common attributes
 
 1. each tag can have a collection of attributes in the form of key=value pairs ( like html ).
 2. each attribute value does NOT need to be enclosed in quotes "" such as for numbers and predefined values such as left, center, right. "list mode=across width=200 { .. }"
