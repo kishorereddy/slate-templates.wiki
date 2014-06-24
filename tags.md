@@ -52,11 +52,14 @@ text tags are the most common and closely match html tags
 
 ### supported attributes
 | attribute name| allowed value | description | examples |
-| :------------ | :------------ |:------------ |
-| text| string | testing | text='some text here'  |
-| color | string | testing |color='some text here'  |
-| emptyvalue | string | testing | text='some text here'  |
-| suffix | string | testing | text='some text here'  |
+| :------------ | :------------ | :------------ |:------------ |
+| text| string | text to display | text='some text here'  |
+| color | string | color of text |color='some text here'  |
+| emptyvalue | string | value to use if text is empty | text='some text here'  |
+| prefix | string | prepends prefix to text | prefix='before'  |
+| suffix | string | appends suffix to text | suffix='after'  |
+| maxchars | number | maximum of chars to display | text='some text here'  |
+| common atts | | see common attributes below |   |
 
 **examples**
 
@@ -89,6 +92,7 @@ p     'paragraph text'
 | src | @ic_icon or @variableName | img @ic_alarm  |
 | width | number | img width=100 |
 | height | number | img width=100 height=120 |
+| common attributes |  | refer to section below |
 
 **NOTE**: 
 
@@ -166,10 +170,7 @@ below are the most common attributes supported ( which are the same as most andr
 
 | name | type | used for | default value | examples |
 | :------------ | :------------ | :------------ | :------------ |:------------ |
-| text| string | **h1** to **h6** **p** **text1** to **text6** | '' | text='text goes here'  |
-| color| string | **h1** to **h6** **p** **text1** to **text6** | default text color | color='Red' or color='#242424' |
-| background-color | string | **list**, **box** |  default background color | color='Red' or color='#242424' |
-| mode | across or down | **list** | down | list mode=across or list across |
+| load | true or false | showing or hiding control | '' | load='false' load=@shouldLoad |
 | width | number | all | match_parent | width=200 |
 | height| number | all | wrap_content | height=200 | 
 | margin | string | all | 0| margin='10,0,10,5' | 
