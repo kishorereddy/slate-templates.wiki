@@ -5,6 +5,7 @@ Like most templating engines, Slate templates consists of 3-4 major components/p
 3. [templates](https://github.com/kishorereddy/slate-templates/wiki/templates)
 4. [styles](https://github.com/kishorereddy/slate-templates/wiki/styles)
 5. [data](https://github.com/kishorereddy/slate-templates/wiki/data)
+5. [limitations](https://github.com/kishorereddy/slate-templates/wiki/limitations)
 
 ## Use cases
 Listed below are some of the most common use cases for templates and how to execute them for android in java.
