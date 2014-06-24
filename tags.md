@@ -1,6 +1,93 @@
 ## syntax
 the fundamental structure of the tag form is :
 
+```javascript
+
+tag:{name}.{style1}.{style2} ( {attribute}* ) 
+
+```
+
+## ids
+you can create ids / names for a tag by suffixing the tag with :{name}
+example:
+```javascript
+text6:firstName 'john'
+text6:lastName  'doe'
+```
+
+
+## styles
+you can link 1 to maximum 5 styles to a tag by suffixing the tag with .{stylename}.
+example:
+```javascript
+text6.accent        'this is accented'
+text6.accent.strong 'this is accented and bolded'
+```
+
+## attributes
+just like xml tags can have attributes ( key=value pairs ). some differences are
+
+```javascript
+// In this example mode=down can be written as just down
+// refer to default attributes below:
+
+// 1. Explicitly defined attributes
+list ( mode=down background-color='Red' )
+{
+}
+
+// 2. Without parenthesis ( ), a newline is assumed to end the tags attributes
+list mode=down background-color='Red'
+{
+}
+
+// 3. Each tag has a default attribute, so the default attribute name can be removed.
+list down background-color='Red'
+{
+}
+
+// 4. Its bad practice to hard code colors so use styles instead.
+list.accent down
+{
+}
+
+```
+
+
+
+## default attributes
+to provide a very concise syntax, most tags have what are called default attributes. the name of the default attribute for a tag can be omitted and the value can simply be supplied.
+ 
+**the value for the default attribute must come after the tag and its optional id, style(s).**
+
+example: text tags ( h1 to h6, p and text1 to text6 ) have the default attribute text=value
+```javascript
+// 1. explicitly specify the text for a text tag
+text6  text='john'
+text6  text='doe'
+
+// 2. use default attribute
+text6 'john'
+text6 'doe'
+
+// 3. combining ids, styles and default attributes
+text6:firstname       'john'
+text6:lastname.strong 'doe'
+
+// 4. list with explicit default attributes
+list mode=down
+{
+}
+
+// 5. list using def
+list down
+{
+}
+
+```
+
+
+
 | tag | :name | .style | .style2 | default attribute value | remaining attributes | body |
 | :------------ | :---------- | :---------- |:---------- |:---------- |:---------- |:---------- |
 | list| :event| .accent | .contrast| down | height=200 | {  }  |
