@@ -109,22 +109,43 @@ img.iconMid @weather.currentImage
 
 **default attribute** mode
 
-| type | tag names | examples |
+
+| attribute name| allowed value | examples |
 | :------------ | :------------ |:------------ |
-| headings | h1 - h6 | h1 'heading 1' |
-| normal text| text1 - text6 | text6 'this is small text' |
-| paragraph | p | p 'this is paragraph text' |
+| mode| across or down | list across { ... } |
+| width | number | list down width=100 { ... } |
+| height | number | list down width=100 height=120 { ... } |
+| background-color| string color or hex value | list down background-color='Red' { ... } |
+
 
 **examples**
 
 ```javascript
-// 1. set the image to the alarm icon ( in android drawable folder )
-img src=@ic_alarm width=100 height=100
+// 1. list across
+list mode=across { }
 
-// 2. avoid using pixels... instead use styles and default attribute 
-img.iconSmall @ic_alarm
+// 2. list down omitting default attribute name
+list down { }
 
-// 3. you can also set the image source dynamically by referencing a variable.
-img.iconMid @weather.currentImage
+// 3. specify background color
+list down background-color='Red' { }
+
+// 4. specify background color hex
+list down background-color='#cccccc' { }
+
+// 5. with children
+list down
+{
+   p 'paragraph text 1'
+   p 'paragraph text 2'
+}
+
+
+// 6. Now list children with variable widths based on the parent
+list across
+{
+    p 'paragraph text 1' width='40%'
+    p 'paragraph text 2' width='60%'
+}
 
 ```
