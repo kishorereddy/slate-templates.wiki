@@ -4,7 +4,7 @@ You can NOT do the following regardless of personal / commercial use.
 1. you can not redistribute the jar file for others to use
 2. you can not use the jar file on a server, only on mobile device / tablet
 3. you can not make any modifications to the code
-4. ** please contact us for any custom changes to the license for your business **
+4. **please contact us for any custom changes to the license for your business**
 
 #Personal use / Beta version
 NOTES: All the common restrictions listed above apply.
