@@ -24,8 +24,9 @@ text6 text=@fullName
 
 ```
 
-## supported tags
-there are only a few tags needed to support most major structures for content.
+## summary
+the following tags are currently supported in slate. more tags / controls will be supported soon in the next release, including scrollview, button, check and more.
+
 
 | tag | purpose  | default attribute | example |
 | :------------ | :------------ | :------------ | :------------ |
