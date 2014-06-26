@@ -5,6 +5,7 @@ minor improvements
 
 1. button, link, check-box, scrollarea controls
 2. bug-fixes and doc updates
+3. less configuration steps ( no need to put styles into your styles.xml )
 
 
 
