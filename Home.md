@@ -6,10 +6,8 @@ Like most templating engines, Slate templates consists of 3-4 major components/p
 4. [styles](https://github.com/kishorereddy/slate-templates/wiki/styles)
 5. [data](https://github.com/kishorereddy/slate-templates/wiki/data)
 5. [limitations](https://github.com/kishorereddy/slate-templates/wiki/limitations)
-
-[license](https://github.com/kishorereddy/slate-templates/wiki/license)
-
-[releases](https://github.com/kishorereddy/slate-templates/wiki/releases)
+6. [license](https://github.com/kishorereddy/slate-templates/wiki/license)
+7. [releases](https://github.com/kishorereddy/slate-templates/wiki/releases)
 
 
 # Sample App
