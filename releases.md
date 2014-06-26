@@ -1,4 +1,4 @@
-# release 1.0.1 ( beta )
+# release 1.0.1 ( beta 2 )
 minor improvements 
 
 **july 10, 2014**
@@ -9,7 +9,7 @@ minor improvements
 
 
 
-# release 1.0.0 ( beta )
+# release 1.0.0 ( beta 1 )
 first version of slate templates
 
 **june 24, 2014**
