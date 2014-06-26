@@ -18,8 +18,8 @@ There is a sample android app available in the github repo that uses slate templ
 
 # Initial release
 This is the first release ( beta ) of slate templates. 
-The second release ( beta 2 ) will be out in mid july.
-Please refer to the [releases](https://github.com/kishorereddy/slate-templates/wiki/releases) section for more info.
+The second release ( beta 2 ) will be out in a few weeks.
+Refer to the [releases](https://github.com/kishorereddy/slate-templates/wiki/releases) section for more info.
 
 # Setup
 The setup for slate-templates involves 3 things:
